@@ -1,0 +1,7 @@
+tensorflow>=2.12
+tensorflow-datasets>=4.9
+scikit-learn>=1.3
+pandas>=2.1
+numpy>=1.23
+matplotlib>=3.7
+umap-learn>=0.5
